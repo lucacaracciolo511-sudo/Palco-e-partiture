@@ -1,0 +1,6 @@
+{
+  "name": "Palco & Partitura",
+  "description": "Archivio editoriale dell'opera lirica: repertorio storico, trame per atti, compositori, arie celebri e guida al libretto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
